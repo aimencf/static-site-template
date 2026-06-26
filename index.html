@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My CMS Site</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      // Set your CMS API URL – this will be replaced by Vercel/Netlify during deploy
+      window.NABI_CMS_API = window.NABI_CMS_API || '{{NABI_CMS_API}}' || '/api'
+    </script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <nav class="top-nav">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <main id="nabi-cms" data-page=""></main>
+    <footer>Powered by Nabi CMS</footer>
+  </body>
+</html>
